@@ -57,7 +57,5 @@ public class javaDataType {
         boolean isSame14 = name1 == name4; //F
         System.out.println(name1.equals(name4)); //T
         boolean isSameIgnoreCase12 = name1.equalsIgnoreCase(name2); //T
-
-
     }
 }
