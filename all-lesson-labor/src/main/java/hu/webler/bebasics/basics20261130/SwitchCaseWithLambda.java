@@ -8,6 +8,7 @@ public class SwitchCaseWithLambda {
         System.out.println("Add be a helyezésed!");
         int userInput = kiseger.nextInt();
         dropPlace(userInput);
+        //System.out.println(medalMaterial);
     }
 
     static String dropPlace ( int runnerNumber ) {
@@ -20,5 +21,6 @@ public class SwitchCaseWithLambda {
         };
         System.out.println("A medálod ebből az anyagból készült: " + medalMaterial);
         return medalMaterial;
+        // return value of the method is never used
     }
 }
