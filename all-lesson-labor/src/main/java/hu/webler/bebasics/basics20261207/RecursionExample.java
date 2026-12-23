@@ -4,10 +4,12 @@ import static java.lang.IO.print;
 
 public class RecursionExample {
     static void main() {
-        System.out.println("Hi there!");
-        //cll();  //stackOverflowError
-        warmCold(5);
-        skyFloor(10,4);
+       // System.out.println("Hi there!");
+        // cll();  //stackOverflowError
+       // warmCold(5);
+       // skyFloor(10,4);
+       // trainArrives(10);
+        recursionTrain(10);
     }
     static void cll() {
         cll();
@@ -31,5 +33,28 @@ public class RecursionExample {
             System.out.println("Sky: "+ sky + ", Floor: "+ floor + ".");
             skyFloor(--sky, floor);
         }
+    }
+
+    static void trainArrives(int minutes) {
+        for (int i = 0; i <= minutes; i++) {
+            int j = 0;
+            while (i < 4) {
+                j++;
+                System.out.println("I ate " + j +" icecream.");
+                i++;
+            }
+        }
+        System.out.println("Train arrived");
+    }
+
+    static void recursionTrain(int monutes) {
+        int iceCream = 0;
+        do {
+            recursionTrain(--monutes);
+        }
+        while (monutes > 4); {
+            iceCream++;
+            System.out.println("i ate " + iceCream + "ice cream.");
+        } //ez egyelőre stackoverflow :c
     }
 }
