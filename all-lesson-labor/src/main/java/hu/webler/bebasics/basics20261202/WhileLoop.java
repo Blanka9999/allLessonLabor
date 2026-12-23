@@ -2,7 +2,7 @@ package hu.webler.bebasics.basics20261202;
 
 import static hu.webler.bebasics.basics20261202.Printer.print;
 
-public class whileLoop {
+public class WhileLoop {
     static int[] numbers = {1, 12, 23, 34, 45, 56, 67, 78, 89, 100 };
     static int length = numbers.length;
 

@@ -1,6 +1,6 @@
 package hu.webler.bebasics.basics20261202;
 
-public class forEach {
+public class ForEach {
     static int[] numbers = { 10, 20, 30, 40, 50};
     static void main() {
         numbersInText();

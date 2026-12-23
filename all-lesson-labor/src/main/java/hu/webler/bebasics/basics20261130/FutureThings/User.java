@@ -1,4 +1,4 @@
-package hu.webler.bebasics.basics20261130.futureThings;
+package hu.webler.bebasics.basics20261130.FutureThings;
 
 public class User {
     private static int counter;

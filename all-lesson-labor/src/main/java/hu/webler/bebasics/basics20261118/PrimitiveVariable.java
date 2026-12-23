@@ -1,6 +1,6 @@
 package hu.webler.bebasics.basics20261118;
 
-public class primitiveVariable {
+public class PrimitiveVariable {
     //static miatt az o-hoz tartozik, de nem az osztály példánya
     public static byte numBEat = 111;
     public static boolean isLocked;
