@@ -6,6 +6,8 @@ import static hu.webler.bebasics.basics20261209.exception.basic.CatchWithReturnA
 import static hu.webler.bebasics.basics20261209.exception.basic.ExceptionInFinally.*;
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyExample.demoTricks;
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyExample.finallyDemo;
+import static hu.webler.bebasics.basics20261209.exception.basic.FinallyNotRun.exitCodeInTry;
+import static hu.webler.bebasics.basics20261209.exception.basic.FinallyNotRun.neverendingCrash;
 
 public class Main {
     static void main() {
@@ -27,7 +29,14 @@ public class Main {
             e.printStackTrace();
         }
          */
-        isHihiShows();
+        //isHihiShows();
+        //exitCodeInTry();
+        try {
+            neverendingCrash();
+        } catch (Exception e){
+            System.out.println("Ez volt a probléma:");
+            e.printStackTrace();
+        }
 
     }
 }
