@@ -7,6 +7,7 @@ import static hu.webler.bebasics.basics20261209.exception.basic.ExceptionInFinal
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyExample.demoTricks;
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyExample.finallyDemo;
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyNotRun.*;
+import static hu.webler.bebasics.basics20261209.exception.intermediate.MultipleCatch.MCDemo;
 
 public class Main {
     static void main() {
@@ -30,6 +31,7 @@ public class Main {
          */
         //isHihiShows();
         //exitCodeInTry();
+        /*
         try {
             everendingZeroDivision();
         } catch (StackOverflowError e) {
@@ -39,5 +41,7 @@ public class Main {
             System.out.println("Kivétel elkapva!");
             e.printStackTrace();
         }
+         */
+        MCDemo();
     }
 }
