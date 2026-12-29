@@ -44,11 +44,12 @@ public class Main {
         }
          */
         //MCDemo();
+        /*
         try {
             iThrowException();
         } catch (Exception e) {
             e.printStackTrace();
         }
-
+        */
     }
 }

@@ -1,4 +1,4 @@
-package hu.webler.bebasics.basics20261209.exception.advanced.exception;
+package hu.webler.bebasics.basics20261209.exception.advanced;
 
 public class ChainedExceptionFromAnotherMethod {
     static void main() {
