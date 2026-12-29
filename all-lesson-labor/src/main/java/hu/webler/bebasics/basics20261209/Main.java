@@ -8,6 +8,7 @@ import static hu.webler.bebasics.basics20261209.exception.basic.FinallyExample.d
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyExample.finallyDemo;
 import static hu.webler.bebasics.basics20261209.exception.basic.FinallyNotRun.*;
 import static hu.webler.bebasics.basics20261209.exception.intermediate.MultipleCatch.MCDemo;
+import static hu.webler.bebasics.basics20261209.exception.intermediate.throwsexception.ThrowsExample.iThrowException;
 
 public class Main {
     static void main() {
@@ -42,6 +43,12 @@ public class Main {
             e.printStackTrace();
         }
          */
-        MCDemo();
+        //MCDemo();
+        try {
+            iThrowException();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+
     }
 }
